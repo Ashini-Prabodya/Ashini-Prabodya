@@ -34,13 +34,6 @@ I am a Software Engineering undergraduate at CINEC Campus, focused on full-stack
 
 ---
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashini-Prabodya&theme=tokyo-night&hide_border=true&area=true" alt="Ashini-Prabodya's GitHub Activity Graph" />
-</p>
-
----
 
 ### 🐍 My GitHub Contributions
 
