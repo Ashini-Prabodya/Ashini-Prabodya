@@ -29,7 +29,7 @@ I am a Software Engineering undergraduate at CINEC Campus, focused on full-stack
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashini-Prabodya&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Ashini-Prabodya&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
 </p>
 
 ---
